@@ -506,7 +506,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &716463689103565250
+--- !u!1001 &1062810975
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -514,6 +514,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4878663036546303511, guid: 0e20605197817994fa1f3083e4c1ac69, type: 3}
+      propertyPath: _interpolateSettings
+      value: 255
+      objectReference: {fileID: 0}
     - target: {fileID: 7091466022068189880, guid: 0e20605197817994fa1f3083e4c1ac69, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -561,8 +565,51 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7980436785371355952, guid: 0e20605197817994fa1f3083e4c1ac69, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1062810977}
   m_SourcePrefab: {fileID: 100100000, guid: 0e20605197817994fa1f3083e4c1ac69, type: 3}
+--- !u!1 &1062810976 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7980436785371355952, guid: 0e20605197817994fa1f3083e4c1ac69, type: 3}
+  m_PrefabInstance: {fileID: 1062810975}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1062810977
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1062810976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5c9283a3edb9584cad14bf7ca5eb3e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Testnetwork
+  _networkRules: {fileID: 0}
+  _visitiblityRules: {fileID: 0}
+  _isSetup: 0
+  _prefabId: -2147483648
+  _hasPrefabScope: 0
+  _prefabScope: 0
+  _componentIndex: -2147483648
+  _shouldBePooled: 0
+  _parent: {fileID: 0}
+  _invertedPathToNearestParent: 
+  _directChildren: []
+  _color: {r: 0.03184688, g: 1, b: 0, a: 1}
+  _renderer: {fileID: 1062810980}
+  _health:
+    _value: 100
+    _ownerAuth: 0
+    _ownerOnly: 0
+    _sendIntervalInSeconds: 0
+--- !u!23 &1062810980 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6119857342122449995, guid: 0e20605197817994fa1f3083e4c1ac69, type: 3}
+  m_PrefabInstance: {fileID: 1062810975}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -570,5 +617,5 @@ SceneRoots:
   - {fileID: 196751587}
   - {fileID: 569278422}
   - {fileID: 757486602}
-  - {fileID: 716463689103565250}
   - {fileID: 30889246}
+  - {fileID: 1062810975}
